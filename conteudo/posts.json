@@ -1,0 +1,533 @@
+{
+  "meta": {
+    "titulo": "Biografia Profissional — série LinkedIn",
+    "autor": "Márcio Luís Moreira de Souza",
+    "fonte": "Currículo Lattes (atualizado em 29/11/2026) + notas do perfil profissional",
+    "regra": "Um capítulo por semana, em ordem cronológica crescente. Todo fato tem lastro no Lattes; a reflexão final é editorial e deve ser revisada antes de publicar.",
+    "total": 29
+  },
+  "posts": [
+    {
+      "n": 1,
+      "periodo": "2000 — 2004",
+      "titulo": "Biologia em Seropédica: o dia em que medi um ácaro",
+      "instituicao": "Universidade Federal Rural do Rio de Janeiro",
+      "local": "Seropédica · RJ",
+      "sinopse": "Morfometria de ácaros, monitoria de anatomia e o primeiro contato com dados.",
+      "chips": [
+        "CNPq",
+        "UFRRJ",
+        "Iniciação Científica"
+      ],
+      "motivo": "rede",
+      "legenda": "Meu primeiro contato com dados foi medir ácaros.\n\nEm 2000 entrei em Ciências Biológicas na UFRRJ, em Seropédica. Achava que ia passar os quatro anos olhando bicho no microscópio — e passei, mas não do jeito que eu imaginava.\n\nFui monitor de Anatomia Animal em 2001 e 2002 e, em 2003, entrei como bolsista de Iniciação Científica no Departamento de Parasitologia Animal, trabalhando com morfometria, morfologia e biometria de ácaros mesostigmatas. O trabalho era medir estruturas minúsculas, comparar formas e decidir o que era variação natural e o que era espécie diferente.\n\nFoi ali que entendi uma coisa que me acompanha até hoje: medir é interpretar. A régua não decide nada — quem decide é o critério que você escolhe antes de medir.\n\nTalvez por isso eu tenha migrado da bancada para a modelagem. A biologia me ensinou a olhar o detalhe; a estatística, a não me perder nele.",
+      "hashtags": "#Biologia #IniciacaoCientifica #UFRRJ #CarreiraCientifica #Morfometria",
+      "fonte_lattes": "linhas 87-89, 616-640",
+      "imagem": "01-biologia-em-seropedica-o-dia-em-que-medi-um-acar.jpg"
+    },
+    {
+      "n": 2,
+      "periodo": "2004 — 2007",
+      "titulo": "Da biologia à engenharia biomédica: modelar um hospital",
+      "instituicao": "COPPE · Universidade Federal do Rio de Janeiro",
+      "local": "Rio de Janeiro · RJ",
+      "sinopse": "Modelagem do impacto de avaliação externa hospitalar (ISO 9000).",
+      "chips": [
+        "Mestrado",
+        "CNPq",
+        "Engenharia Biomédica"
+      ],
+      "motivo": "curvas",
+      "legenda": "Em 2004 troquei o microscópio por um problema de gestão.\n\nEntrei no mestrado em Engenharia Biomédica da COPPE/UFRJ e defendi, em 2007, a dissertação “Modelagem do impacto de mecanismo externo de avaliação hospitalar — ISO 9000”, orientado pelo professor Roberto Macoto Ichinose, com bolsa do CNPq.\n\nA pergunta era simples de enunciar e difícil de responder: o que muda de fato num hospital quando ele passa a ser avaliado por um programa externo de qualidade? Não no discurso institucional — nos indicadores.\n\nPassei o mestrado aprendendo a traduzir processo em variável. Foi meu primeiro contato sério com modelagem aplicada a um sistema real, com gente dentro, prazo, orçamento e resistência à mudança.\n\nSaí da COPPE convencido de uma ideia que hoje parece óbvia, mas em 2007 não era: engenharia e saúde não são áreas vizinhas. São a mesma área vista de dois ângulos.",
+      "hashtags": "#EngenhariaBiomedica #COPPE #UFRJ #GestaoEmSaude #QualidadeISO9000",
+      "fonte_lattes": "linhas 80-88, 611-615",
+      "imagem": "02-da-biologia-a-engenharia-biomedica-modelar-um-ho.jpg"
+    },
+    {
+      "n": 3,
+      "periodo": "2006 — 2007",
+      "titulo": "Primeira sala de aula: bioestatística para enfermagem",
+      "instituicao": "Associação Presbiteriana de Educação e Pesquisa",
+      "local": "Juiz de Fora · MG",
+      "sinopse": "Bioestatística, coordenação de pós-graduação e a Comissão Própria de Avaliação.",
+      "chips": [
+        "Docência",
+        "Bioestatística",
+        "CPA"
+      ],
+      "motivo": "onda",
+      "legenda": "Meu primeiro emprego como professor foi dar bioestatística para quem tinha pavor de estatística.\n\nEm 2006 entrei na Associação Presbiteriana de Educação e Pesquisa, a ASPEP, em Juiz de Fora, como professor de ensino superior: Bioestatística na Enfermagem e Probabilidade e Estatística em Sistemas de Informação.\n\nEm outubro daquele ano assumi também a coordenação de pós-graduação da casa. Em abril de 2007, a coordenação da Comissão Própria de Avaliação — que na prática era fazer avaliação institucional com planilha, entrevista e relatório.\n\nAprendi duas coisas que uso até hoje.\n\nA primeira: ninguém odeia estatística. As pessoas odeiam ter sido ensinadas a estatística por alguém que não sabia para que ela servia. Quando o exemplo vem do plantão, do prontuário, do surto na cidade, a turma acorda.\n\nA segunda: avaliar instituição é fazer estatística com consequências políticas. Um relatório de CPA pode mudar curso, contrato e carreira.\n\nFoi ali que decidi que meu lugar era a sala de aula — desde que ela tivesse janela para o mundo real.",
+      "hashtags": "#Docencia #Bioestatistica #EducacaoSuperior #AvaliacaoInstitucional",
+      "fonte_lattes": "linhas 567-610",
+      "imagem": "03-primeira-sala-de-aula-bioestatistica-para-enferm.jpg"
+    },
+    {
+      "n": 4,
+      "periodo": "2007 — 2010",
+      "titulo": "O professor itinerante",
+      "instituicao": "Doctum, FIC, João XXIII, Equipe e Wise",
+      "local": "Zona da Mata e Campo das Vertentes · MG",
+      "sinopse": "Seis vínculos em quatro anos, do ensino fundamental à pós-graduação.",
+      "chips": [
+        "6 vínculos",
+        "Estrada",
+        "Ensino"
+      ],
+      "motivo": "rede",
+      "legenda": "Entre 2007 e 2010 dei aula em seis instituições. Nenhuma delas era universidade federal.\n\nInstituto Doctum, em 2007. Fundação Comunitária Educacional de Cataguases, de 2007 a 2008. Escola João XXIII e as duas unidades da Sociedade Educacional Equipe, Leopoldina e Cataguases, de 2008 a 2009. Wise Cursos e Treinamentos, de 2008 a 2010, na pós-graduação.\n\nMatemática I para administração, estatística para pós-graduação, ensino técnico, ensino fundamental. Cidades diferentes na mesma semana: Cataguases, Leopoldina, Juiz de Fora.\n\nIsso não é currículo bonito. É o que a maioria dos professores brasileiros faz antes de conseguir um concurso. E é onde se aprende a dar aula de verdade: sem plano B, sem monitor, sem projetor que funcione.\n\nAprendi a entrar numa sala desconhecida e conquistar atenção em quatro minutos. Aprendi a dar a mesma matéria em 50 minutos e em três horas. Aprendi que quem paga a disciplina cobra resultado e quem não paga também — só muda o jeito de cobrar.\n\nLevei essa bagagem para a universidade federal e nunca deixei de usá-la.\n\nQuantas salas diferentes você já teve que conquistar?",
+      "hashtags": "#Docencia #Educacao #Carreira #ZonaDaMata #EnsinoSuperior",
+      "fonte_lattes": "linhas 512-566",
+      "imagem": "04-o-professor-itinerante.jpg"
+    },
+    {
+      "n": 5,
+      "periodo": "2008 — 2012",
+      "titulo": "Amostragem complexa: quando a média mente",
+      "instituicao": "UFJF · Projetos FAPEMIG",
+      "local": "Juiz de Fora · MG",
+      "sinopse": "Modelagem longitudinal de dados da PME/IBGE e do painel britânico BHPS.",
+      "chips": [
+        "FAPEMIG",
+        "Amostragem",
+        "IBGE"
+      ],
+      "motivo": "trelica",
+      "legenda": "Se você sorteia uma amostra errada, o erro não aparece no resultado. Aparece na política pública.\n\nEntre 2008 e 2012 participei, com Marcel de Toledo Vieira e Ronaldo Rocha Bastos, de dois projetos financiados pela FAPEMIG sobre análise e modelagem longitudinal de dados amostrais sócio-demográficos. Trabalhávamos com dados da PME/IBGE comparando regiões metropolitanas brasileiras e com o painel britânico BHPS.\n\nO problema central era o efeito de conglomeração: em pesquisas por domicílio, as pessoas não são sorteadas de forma independente — elas vêm em grupos. Ignorar isso subestima o erro padrão e faz o pesquisador anunciar como “significativo” aquilo que é ruído.\n\nAprendi a desconfiar de intervalo de confiança calculado no piloto automático. E aprendi a trabalhar em equipe interdisciplinar: eu vinha da biomédica, eles da estatística, e ninguém era dono do método.\n\nMétodo bom é o que sobrevive ao escrutínio de quem pensa diferente.",
+      "hashtags": "#Estatistica #Amostragem #FAPEMIG #IBGE #CienciaDeDados",
+      "fonte_lattes": "linhas 748-787",
+      "imagem": "05-amostragem-complexa-quando-a-media-mente.jpg"
+    },
+    {
+      "n": 6,
+      "periodo": "2009 — 2011",
+      "titulo": "Estatística para quem tem medo de estatística",
+      "instituicao": "UFJF · Professor Substituto",
+      "local": "Juiz de Fora · MG",
+      "sinopse": "Turmas de oito cursos, o blog Estatística & Cia. e as primeiras aulas em vídeo.",
+      "chips": [
+        "Docência",
+        "YouTube",
+        "Educação Aberta"
+      ],
+      "motivo": "curvas",
+      "legenda": "Entre 2009 e 2011 fui professor substituto na UFJF e dei estatística para quase todo mundo, menos para quem fazia estatística.\n\nEconomia e administração primeiro. Depois engenharias, biologia, química e física. Em 2010, turismo. Em 2011, educação física e ciências sociais. Estatística Econômica, Cálculo de Probabilidade, Elementos de Estatística, Introdução à Bioestatística, Laboratório de Ciências.\n\nAprendi ali que o problema não era o conteúdo — era o acesso.\n\nNo primeiro ano criei o blog “Estatística & Cia.” e um canal no YouTube. Em 2009 isso era quase exótico: vídeo de aula era coisa de cursinho, não de universidade.\n\nA lógica era simples. O aluno que trava numa lista às 23h não tem professor ao lado. Se ele pode assistir de novo, no ritmo dele, a aula deixa de ser um evento único e vira material.\n\nQuinze anos depois isso tem nome — sala de aula invertida, TDIC, educação aberta. Na época era só teimosia.\n\nVocê já transformou uma aula sua em material que o aluno usa sem você?",
+      "hashtags": "#Docencia #EducacaoAberta #YouTube #Estatistica #TDIC",
+      "fonte_lattes": "linhas 156-223, 1443-1451",
+      "imagem": "06-estatistica-para-quem-tem-medo-de-estatistica.jpg"
+    },
+    {
+      "n": 7,
+      "periodo": "2010",
+      "titulo": "O plano amostral que mediu a alfabetização de Minas",
+      "instituicao": "Governo de Minas Gerais · Proalfa",
+      "local": "Minas Gerais",
+      "sinopse": "Desenhar a amostra que estima a alfabetização das redes públicas mineiras.",
+      "chips": [
+        "Consultoria",
+        "Amostragem",
+        "Políticas Públicas"
+      ],
+      "motivo": "onda",
+      "legenda": "Em 2010 fui chamado para uma consultoria que mudou minha noção de escala.\n\nCom Marcel de Toledo Vieira, assinei o Plano Amostral da Pesquisa Proalfa — a avaliação da alfabetização das redes públicas de Minas Gerais.\n\nAté então eu havia trabalhado com dados que outros coletavam. Ali era o contrário: eu precisava desenhar como a coleta aconteceria. Quantas escolas, quantas turmas, quantos alunos por estrato, qual peso cada escola receberia na estimativa estadual.\n\nA responsabilidade é desconfortável e saudável. Se o plano amostral está errado, o resultado do estado inteiro está errado — e ninguém vai perceber, porque o número sai bonito no relatório.\n\nAprendi a documentar cada decisão metodológica como se alguém fosse auditar. Porque alguém vai.\n\nVocê já pensou em quantas decisões estatísticas invisíveis sustentam os números que lê no jornal?",
+      "hashtags": "#Amostragem #AvaliacaoEducacional #Proalfa #MinasGerais #PoliticasPublicas",
+      "fonte_lattes": "linhas 1322-1330",
+      "imagem": "07-o-plano-amostral-que-mediu-a-alfabetizacao-de-mi.jpg"
+    },
+    {
+      "n": 8,
+      "periodo": "2012 — 2015",
+      "titulo": "Estatística para quem vai decidir",
+      "instituicao": "FIVJ · Instituto Metodista Grambery",
+      "local": "Juiz de Fora · MG",
+      "sinopse": "Estatística I e II, métodos quantitativos e consultoria em educação a distância.",
+      "chips": [
+        "Administração",
+        "Estatística",
+        "EaD"
+      ],
+      "motivo": "trelica",
+      "legenda": "De 2012 a 2014 dei Estatística I, Estatística II e Métodos Quantitativos para cursos de Administração nas Faculdades Integradas Vianna Junior. Em 2013, também no Instituto Metodista Grambery.\n\nÉ um público diferente do de exatas. O aluno de administração não quer a demonstração do teorema; ele quer saber quando usar, o que aquele número autoriza a decidir e o que ele esconde.\n\nFoi onde aprendi a ensinar estatística como linguagem de decisão, não como cálculo. Regressão que não muda nenhuma decisão da empresa é só uma tabela com estrelinhas.\n\nEm 2014 e 2015 voltei ao Grambery como consultor em educação a distância. Ali o problema virou outro: como ensinar o que eu ensinava em sala para quem está longe e muitas vezes sozinho.\n\nDuas perguntas que carrego desde essa época:\n\nUm número que ninguém usa para decidir — serve para quê?\n\nE um curso que ninguém termina — ensinou o quê?",
+      "hashtags": "#Estatistica #Administracao #EaD #Docencia #Gestao",
+      "fonte_lattes": "linhas 469-511",
+      "imagem": "08-estatistica-para-quem-vai-decidir.jpg"
+    },
+    {
+      "n": 9,
+      "periodo": "2013 — 2015",
+      "titulo": "O concurso que mudou meu endereço",
+      "instituicao": "UFJF · Campus Avançado Governador Valadares",
+      "local": "Governador Valadares · MG",
+      "sinopse": "Edital 22/2013 e a escolha de construir carreira no interior de Minas.",
+      "chips": [
+        "Concurso",
+        "UFJF/GV",
+        "Magistério Superior"
+      ],
+      "motivo": "rede",
+      "legenda": "Em 2013 prestei o concurso que definiu onde eu construiria minha carreira.\n\nEdital 22/2013, Portaria 1036/2013, o concurso para professor no Campus Avançado Governador Valadares da UFJF. Fui aprovado e, em 2015, assumi como Professor Adjunto, dedicação exclusiva — o vínculo que tenho até hoje, depois de um período como substituto em 2014 e 2015.\n\nGovernador Valadares não era o destino óbvio para quem fez COPPE no Rio. É uma cidade do leste de Minas, com foco endêmico de hanseníase no Sudeste e um território marcado pelo rompimento da barragem de Fundão.\n\nFoi exatamente por isso que fiquei.\n\nTem uma frase que repito para meus orientandos: pesquisa boa é a que só poderia ter sido feita ali. Se o resultado poderia ter saído de qualquer lugar, provavelmente ele não responde a pergunta de ninguém.\n\nOnde está o seu “ali”?",
+      "hashtags": "#UFJF #GovernadorValadares #MagisterioSuperior #CarreiraCientifica #ValeDoRioDoce",
+      "fonte_lattes": "linhas 135-160, 1485-1500",
+      "imagem": "09-o-concurso-que-mudou-meu-endereco.jpg"
+    },
+    {
+      "n": 10,
+      "periodo": "2014 — 2015",
+      "titulo": "Pesquisa operacional para quem decide",
+      "instituicao": "Fundação Educacional Machado Sobrinho",
+      "local": "Juiz de Fora · MG",
+      "sinopse": "Métodos quantitativos e otimização para administração e engenharia de produção.",
+      "chips": [
+        "Pesquisa Operacional",
+        "Otimização",
+        "Gestão"
+      ],
+      "motivo": "curvas",
+      "legenda": "Em 2014 e 2015 fui professor na Fundação Educacional Machado Sobrinho, em Juiz de Fora, dando Métodos Quantitativos e Pesquisa Operacional I e II para Administração e Engenharia de Produção.\n\nPesquisa Operacional é a disciplina mais honesta que existe: ela te obriga a escrever a função objetivo. “Quero melhorar o atendimento” não é objetivo. “Minimizar o tempo médio de espera sujeito a custo menor ou igual a X e a N atendentes” é.\n\nEnsinar isso para futuros gestores foi um exercício de tradução. Muita gente chega achando que otimizar é escolher a melhor opção entre as que existem. Sai sabendo que otimizar é, antes de tudo, declarar o que você está disposto a sacrificar.\n\nNo mesmo período eu começava um projeto de extensão em hanseníase no médio Rio Doce — e a mesma lógica apareceu: sem função objetivo clara, ação de saúde vira campanha bonita sem indicador.\n\nQual é a sua função objetivo deste ano?",
+      "hashtags": "#PesquisaOperacional #Gestao #Docencia #Otimizacao",
+      "fonte_lattes": "linhas 440-468",
+      "imagem": "10-pesquisa-operacional-para-quem-decide.jpg"
+    },
+    {
+      "n": 11,
+      "periodo": "2014 — atual",
+      "titulo": "A doença que o Brasil esqueceu",
+      "instituicao": "Projeto de extensão · Médio Rio Doce",
+      "local": "Governador Valadares e região · MG",
+      "sinopse": "Educação continuada e controle da hanseníase em comunidades de alto risco.",
+      "chips": [
+        "Extensão",
+        "Hanseníase",
+        "SUS"
+      ],
+      "motivo": "onda",
+      "legenda": "Desde 2014 coordeno um projeto de extensão sobre hanseníase em comunidades de alto risco no médio Rio Doce. Ele nunca virou manchete. É o que mais me orgulha.\n\nA hanseníase é uma doença de tecnologia disponível e acesso escasso. O diagnóstico é clínico, o tratamento é gratuito pelo SUS, a cura existe. Mesmo assim o Brasil lidera o mundo em proporção de casos por habitante.\n\nExtensão, aqui, não é caridade. É transferência de tecnologia de diagnóstico para quem está na ponta.\n\nAprendi que extensão não é o irmão pobre da pesquisa. É o teste de realidade dela. Se a sua descoberta não muda o que a agente de saúde faz na visita domiciliar, ela ainda não está pronta.\n\nO que, na sua área, já existe e não chega?",
+      "hashtags": "#Hanseniase #SaudePublica #Extensao #SUS #ValeDoRioDoce",
+      "fonte_lattes": "linhas 819-845",
+      "imagem": "11-a-doenca-que-o-brasil-esqueceu.jpg"
+    },
+    {
+      "n": 12,
+      "periodo": "2013 — 2021",
+      "titulo": "Quem adoece depois do contato",
+      "instituicao": "UFJF · Projetos de pesquisa em hanseníase",
+      "local": "Governador Valadares e Teófilo Otoni · MG",
+      "sinopse": "Sorologia e biologia molecular no acompanhamento de contatos de hanseníase.",
+      "chips": [
+        "Pesquisa",
+        "Hanseníase",
+        "Epidemiologia"
+      ],
+      "motivo": "trelica",
+      "legenda": "Entre 2013 e 2021 coordenei dois projetos de pesquisa sobre a transmissibilidade da hanseníase entre contatos de pacientes em Governador Valadares e Teófilo Otoni.\n\nA pergunta: por que algumas pessoas que convivem com um caso confirmado adoecem e outras não? O projeto DECIT 2008 já tinha mostrado a necessidade de acompanhar contatos intradomiciliares para diagnóstico precoce.\n\nTrabalhamos com integração de métodos sorológicos e moleculares — não só “quem tem anticorpo”, mas quem tem marcador de infecção ativa. Numa equipe que incluía Lucia Fraga, Euzenir Sarno, Milton Moraes, Alexandre Castelo Branco e Maria Aparecida Grossi.\n\nForam oito anos. Publicação em revista não paga esse tempo. O que paga é ver o serviço de saúde mudar o protocolo de acompanhamento de contato.\n\nPesquisa em saúde coletiva tem um cronômetro diferente do artigo. Você precisa aprender a esperar.\n\nQuanto tempo você está disposto a esperar pelo resultado que importa?",
+      "hashtags": "#Hanseniase #Pesquisa #Epidemiologia #SaudeColetiva #Fiocruz",
+      "fonte_lattes": "linhas 731-750",
+      "imagem": "12-quem-adoece-depois-do-contato.jpg"
+    },
+    {
+      "n": 13,
+      "periodo": "2016 — 2017",
+      "titulo": "Dois programas de computador e um hábito",
+      "instituicao": "Software científico · UFJF",
+      "local": "Governador Valadares · MG",
+      "sinopse": "StaTests, Hemo Match e a decisão de publicar método como ferramenta.",
+      "chips": [
+        "Software",
+        "Docência",
+        "Ciência Aberta"
+      ],
+      "motivo": "rede",
+      "legenda": "Em 2016 coloquei dois programas de computador no mundo: StaTests e Hemo Match. Em 2017 veio o Bússola Hansen.\n\nO StaTests nasceu de uma irritação de sala de aula. O aluno de pós-graduação aprendia teste de hipótese no quadro e, na hora de planejar o experimento, escolhia o teste errado. A ferramenta o obriga a declarar o desenho antes de rodar o número.\n\nO Hemo Match veio da hemoterapia: compatibilização, um problema de decisão com consequência imediata.\n\nDe lá para cá foram mais oito, do iSell ao ChatBot do PROFBIO. Hoje são onze programas de computador no meu Lattes, vários com DOI no Zenodo.\n\nNunca fiz curso de programação. Aprendi resolvendo problema meu e de quem estava perto.\n\nSoftware, para mim, é a forma mais barata de publicar um método: em vez de descrever em três páginas como fazer, eu entrego o botão.\n\nQual método da sua área ainda depende de boa vontade para ser aplicado?",
+      "hashtags": "#SoftwareCientifico #CienciaAberta #DesenvolvimentoFullStack #Zenodo",
+      "fonte_lattes": "linhas 1334-1390",
+      "imagem": "13-dois-programas-de-computador-e-um-habito.jpg"
+    },
+    {
+      "n": 14,
+      "periodo": "2017",
+      "titulo": "Um programa chamado Bússola",
+      "instituicao": "Bússola Hansen",
+      "local": "Governador Valadares · MG",
+      "sinopse": "O que o nome de uma ferramenta promete — e o que ela precisa cumprir.",
+      "chips": [
+        "Saúde Digital",
+        "Hanseníase",
+        "Software"
+      ],
+      "motivo": "curvas",
+      "legenda": "Em 2017 coloquei no Lattes, com G. A. Lopes, um programa de computador chamado Bússola Hansen.\n\nO nome não é enfeite. Ferramenta de saúde feita para o interior precisa ser uma bússola: apontar o norte para o profissional que está sozinho num posto de município pequeno, diante de um caso que ele viu duas vezes na graduação.\n\nO que eu aprendi nesse período vale para qualquer software de saúde: a ferramenta mais útil raramente é a mais sofisticada. É a que cabe no bolso de quem tem 15 minutos de consulta e sinal ruim de internet.\n\nJá vi muita inteligência artificial impressionante que ninguém usa. E planilha feia que salvou vidas.\n\nO que você construiu que realmente entrou no fluxo de alguém?",
+      "hashtags": "#Hanseniase #SaudeDigital #Software #SaudePublica #Inovacao",
+      "fonte_lattes": "linhas 1352-1356",
+      "imagem": "14-um-programa-chamado-bussola.jpg"
+    },
+    {
+      "n": 15,
+      "periodo": "2017 — 2021",
+      "titulo": "Uma tese para prever a doença",
+      "instituicao": "Doutorado · UFJF, Multicêntrico em Bioquímica",
+      "local": "Governador Valadares · MG",
+      "sinopse": "Reconhecimento de padrões para um algoritmo de suscetibilidade à hanseníase.",
+      "chips": [
+        "Doutorado",
+        "CAPES",
+        "Inteligência Artificial"
+      ],
+      "motivo": "onda",
+      "legenda": "Em 2017 comecei o doutorado que juntou as três coisas que eu sabia fazer: biologia, estatística e código.\n\nDoutorado Multicêntrico em Bioquímica e Biologia Molecular, na UFJF, sob orientação de Lucia Alves de Oliveira Fraga e co-orientação de Cibele Velloso Rodrigues, com bolsa CAPES.\n\nA tese: reconhecimento de padrões moleculares, clínicos e imunológicos para criar um algoritmo de suscetibilidade e evolução clínica da hanseníase baseado em inteligência artificial.\n\nTraduzindo: em vez de olhar um marcador por vez, olhar o conjunto — genética, imunologia, clínica — e perguntar se o padrão combinado prediz o que o marcador isolado não prediz.\n\nEm 2017 eu ainda escrevia “machine learning” com desconfiança. Terminei convencido de que o gargalo nunca foi o algoritmo. Foi a qualidade do dado clínico.\n\nModelo bom com dado ruim é opinião com sotaque matemático.",
+      "hashtags": "#InteligenciaArtificial #Hanseniase #Doutorado #MachineLearning #UFJF",
+      "fonte_lattes": "linhas 64-79",
+      "imagem": "15-uma-tese-para-prever-a-doenca.jpg"
+    },
+    {
+      "n": 16,
+      "periodo": "2017 — atual",
+      "titulo": "Ilha Brava: ciência onde a água mudou",
+      "instituicao": "UFJF · Parasitoses intestinais e esquistossomose",
+      "local": "Peçanha e Governador Valadares · MG",
+      "sinopse": "Prevalência de enteroparasitoses em escolares e na comunidade ribeirinha.",
+      "chips": [
+        "Parasitologia",
+        "Rio Doce",
+        "Saúde Coletiva"
+      ],
+      "motivo": "rede",
+      "legenda": "Desde 2017 participo de dois projetos sobre parasitoses intestinais e esquistossomose que me ensinaram o que é fazer pesquisa em território atingido.\n\nO primeiro, em escolares de Peçanha, no Vale do Rio Doce.\n\nO segundo, na comunidade ribeirinha de Ilha Brava, em Governador Valadares, diretamente afetada pelo rompimento da barragem de Fundão, em Mariana, em 2015. A população teve que mudar hábitos de armazenamento e buscar novas fontes de água. Epidemiologicamente, isso é uma condição favorável à transmissão de enteroparasitoses.\n\nO desenho é simples: exame parasitológico de fezes pelo método HPJ, prevalência, fatores associados, proposta de ação.\n\nSimples no papel. No campo, é barco, é maré, é comunidade que já foi pesquisada demais e recebeu de menos.\n\nFazer ciência onde as pessoas já foram objeto de estudo é um exercício ético antes de ser metodológico.\n\nO que a sua pesquisa devolve para quem participou dela?",
+      "hashtags": "#Epidemiologia #Parasitologia #RioDoce #SaudeColetiva #EticaEmPesquisa",
+      "fonte_lattes": "linhas 694-730",
+      "imagem": "16-ilha-brava-ciencia-onde-a-agua-mudou.jpg"
+    },
+    {
+      "n": 17,
+      "periodo": "2019 — 2020",
+      "titulo": "San Diego, laboratório de bioinformática",
+      "instituicao": "University of California, San Diego",
+      "local": "San Diego · Califórnia",
+      "sinopse": "Doutorado sanduíche com Ruben Abagyan e a lição sobre engenharia de dados.",
+      "chips": [
+        "CAPES/PDSE",
+        "UCSD",
+        "Bioinformática"
+      ],
+      "motivo": "curvas",
+      "legenda": "Em 2019 atravessei o continente para aprender a parte que me faltava.\n\nDoutorado sanduíche na Universidade da Califórnia, San Diego, no laboratório do professor Ruben Abagyan, com bolsa CAPES/PDSE, Edital 41/2018.\n\nO que eu fui buscar não foi algoritmo novo. Foi rigor de bioinformática estrutural: como tratar dado biológico que vem em escala, com ruído e com estrutura de dependência.\n\nVoltei com uma convicção que hoje virou minha bandeira: a diferença entre um modelo que funciona no notebook e um que funciona na vida é engenharia de dados, não arquitetura de rede neural.\n\nVoltei também com outra coisa, menos acadêmica. Vi como um laboratório americano trata pós-graduando como profissional: horário, escopo, autoria combinada antes do experimento.\n\nIsso eu trouxe na mala e aplico com meus orientandos até hoje.",
+      "hashtags": "#UCSD #DoutoradoSanduiche #Bioinformatica #CAPES #Pesquisa",
+      "fonte_lattes": "linhas 91-97, 2102-2105",
+      "imagem": "17-san-diego-laboratorio-de-bioinformatica.jpg"
+    },
+    {
+      "n": 18,
+      "periodo": "2021",
+      "titulo": "O dia em que o algoritmo virou tese",
+      "instituicao": "Grupo Machine Learning Governador Valadares",
+      "local": "Governador Valadares · MG",
+      "sinopse": "Defesa do doutorado, criação do grupo no DGP/CNPq e a organização em quatro linhas.",
+      "chips": [
+        "DGP/CNPq",
+        "Pesquisa",
+        "Interior"
+      ],
+      "motivo": "trelica",
+      "legenda": "Em 2021 defendi a tese de doutorado. O grupo de pesquisa que hoje coordeno nasceu dessa mesma pergunta.\n\nO grupo se chama “Machine Learning Governador Valadares” e está registrado no Diretório dos Grupos de Pesquisa do CNPq. A pergunta que o organiza: por que não fazer IA de ponta numa cidade do leste de Minas, longe dos grandes centros?\n\nA resposta é logística e é política. Logística porque dado bom mora no território: o prontuário, o laboratório, o agente de saúde. Política porque quem forma gente boa em IA em São Paulo não forma quem vai resolver o problema de Governador Valadares.\n\nOrganizei minha pesquisa em quatro linhas: aplicação de inteligência artificial; automação, controle de processos, instrumentação e robótica; ciência de dados aplicada; e T.I. para todos.\n\nA ligação é sempre a mesma: transformar informação em decisão.\n\n“T.I. para todos” é a linha que mais me define e a que menos rende currículo. É oficina de planilha, curso de R para agente de saúde, letramento digital para professor.\n\nVocê já considerou que o seu melhor projeto talvez só faça sentido longe dos grandes centros?",
+      "hashtags": "#UFJF #MachineLearning #GovernadorValadares #Pesquisa #CNPq",
+      "fonte_lattes": "linhas 290-300, 640-650",
+      "imagem": "18-o-dia-em-que-o-algoritmo-virou-tese.jpg"
+    },
+    {
+      "n": 19,
+      "periodo": "2022",
+      "titulo": "IA embarcada numa startup",
+      "instituicao": "Sigma Solutions",
+      "local": "Minas Gerais",
+      "sinopse": "O abismo entre a prova de conceito acadêmica e o produto que alguém usa.",
+      "chips": [
+        "Startup",
+        "Diagnóstico",
+        "IA"
+      ],
+      "motivo": "onda",
+      "legenda": "Em 2022 fui convidado a contar, num vídeo, como a IA embarcada numa startup impacta o território. A startup era a Sigma Solutions, e o tema era diagnóstico clínico.\n\nO aprendizado não foi sobre modelo. Foi sobre o abismo entre prova de conceito e produto.\n\nNa universidade, o modelo precisa vencer a linha de base na validação cruzada. Na startup, ele precisa vencer a linha de base e caber num celular e rodar sem internet e ser explicável para o médico e custar menos que o erro que evita.\n\nMuita gente acha que o problema é esse último item. É o penúltimo: a explicabilidade. Profissional de saúde não adota caixa-preta em decisão clínica, e ele está certo.\n\nAprendi a projetar modelo pensando em quem vai dizer não para ele.\n\nVocê já parou para perguntar por que o usuário final rejeitaria a sua solução?",
+      "hashtags": "#InteligenciaArtificial #Startup #SaudeDigital #Inovacao #Diagnostico",
+      "fonte_lattes": "linhas 1481-1486",
+      "imagem": "19-ia-embarcada-numa-startup.jpg"
+    },
+    {
+      "n": 20,
+      "periodo": "2022 — 2023",
+      "titulo": "Uma caneta que sente o frio e o calor",
+      "instituicao": "TermoTest · FAPEMIG",
+      "local": "Governador Valadares · MG",
+      "sinopse": "Dispositivo de baixo custo para testar sensibilidade térmica na hanseníase.",
+      "chips": [
+        "FAPEMIG",
+        "Instrumentação",
+        "Cultura Maker"
+      ],
+      "motivo": "curvas",
+      "legenda": "Entre 2022 e 2023 coordenei um projeto financiado pela FAPEMIG que terminou num objeto: o TermoTest.\n\nUm dispositivo do tamanho de uma caneta, leve, recarregável e barato, capaz de testar sensibilidade térmica — frio e quente — em áreas pequenas de pele.\n\nPor que isso importa: a hanseníase neural pura compromete nervo sem lesão cutânea visível. O exame atual testa sensibilidade tátil e dolorosa. A térmica, que segundo a OMS poderia aumentar a taxa de diagnóstico em até 25%, é descartada na prática porque é difícil de aplicar.\n\nO Brasil gastou R$ 2,95 bilhões entre 2002 e 2015 pagando benefícios a pessoas com hanseníase que poderiam ter sido curadas se o diagnóstico tivesse sido precoce.\n\nUm sensor, um firmware, uma impressora 3D. Não é pesquisa de fronteira. É pesquisa de consequência.\n\nQual instrumento barato resolveria um problema caro na sua área?",
+      "hashtags": "#Hanseniase #Instrumentacao #FAPEMIG #CulturaMaker #SaudePublica",
+      "fonte_lattes": "linhas 790-825",
+      "imagem": "20-uma-caneta-que-sente-o-frio-e-o-calor.jpg"
+    },
+    {
+      "n": 21,
+      "periodo": "2022 — 2026",
+      "titulo": "Ensinar professores a ensinar com IA",
+      "instituicao": "PROFBIO · UFJF",
+      "local": "Rede nacional · MG",
+      "sinopse": "Duas dissertações, uma pergunta: a tecnologia melhora a aula de biologia?",
+      "chips": [
+        "PROFBIO",
+        "CAPES",
+        "Formação de Professores"
+      ],
+      "motivo": "rede",
+      "legenda": "O PROFBIO é um mestrado profissional em ensino de biologia, em rede nacional. Nele, co-orientei duas dissertações que contam uma história.\n\nEm 2022, Guilherme José Pereira defendeu sobre o uso de inteligência artificial como ferramenta didático-pedagógica no ensino de biologia. Em 2026, Gilson Bruno Souza e Silva defendeu “Do giz às telas”, comparando a efetividade de abordagens tradicionais e tecnológicas no ensino de células.\n\nO segundo resultado virou notícia no portal da UFJF e artigo no Arquivo Brasileiro de Educação. Não porque “tecnologia é melhor”. Porque mediu.\n\nMestrado profissional tem uma virtude que a academia às vezes esquece: o produto é a prática de alguém.\n\nSe a sua pesquisa não muda a aula de segunda-feira, ela mudou o quê?",
+      "hashtags": "#PROFBIO #Educacao #FormacaoDeProfessores #UFJF #EnsinoDeBiologia",
+      "fonte_lattes": "linhas 1245-1248, 1774-1789, 1889-1901",
+      "imagem": "21-ensinar-professores-a-ensinar-com-ia.jpg"
+    },
+    {
+      "n": 22,
+      "periodo": "2022",
+      "titulo": "Uma tese de doutorado em música",
+      "instituicao": "UNESP · Pós-Graduação em Música",
+      "local": "São Paulo · SP",
+      "sinopse": "Co-orientar um doutorado fora da minha área ensinou o que é interdisciplinaridade.",
+      "chips": [
+        "Música",
+        "Psicometria",
+        "Interdisciplinaridade"
+      ],
+      "motivo": "onda",
+      "legenda": "Em 2022 co-orientei uma tese de doutorado em Música, na UNESP. Eu, bioestatístico.\n\nO trabalho de Willterman Sottani Coelho propunha um dispositivo auxiliar para graduar obras de repertório coral por dificuldade. O problema: o regente precisa escolher repertório adequado ao nível do grupo, mas “difícil” é uma percepção, não uma medida.\n\nO que eu levei foi escala e psicometria. O que eu trouxe foi humildade: em música, dificuldade não é só número de notas por segundo. É tessitura, intervalo, independência de vozes, densidade harmônica.\n\nConstruímos um instrumento de graduação que um regente consegue aplicar.\n\nFoi o projeto que mais me ensinou sobre interdisciplinaridade de verdade. Não é juntar dois especialistas numa sala. É aceitar que o critério do outro pode invalidar o seu.\n\nQual área você acha que nunca teria nada a ver com a sua? E por quê?",
+      "hashtags": "#Interdisciplinaridade #Musica #Psicometria #Doutorado #UNESP",
+      "fonte_lattes": "linhas 1790-1800",
+      "imagem": "22-uma-tese-de-doutorado-em-musica.jpg"
+    },
+    {
+      "n": 23,
+      "periodo": "2023 — 2026",
+      "titulo": "Da sala de aula para o produto",
+      "instituicao": "IEBT · Sebrae Supernova",
+      "local": "Vale do Rio Doce e Belo Horizonte · MG",
+      "sinopse": "Formação em inovação e os sistemas que nasceram de alguém reclamando de um processo.",
+      "chips": [
+        "Inovação",
+        "IEBT",
+        "Sebrae"
+      ],
+      "motivo": "trelica",
+      "legenda": "Em três anos, três formações mudaram como eu trabalho: RD Labs/IEBT em 2023, EVTECIAS/IEBT em 2024 e a 2ª temporada do Sebrae Supernova em 2026.\n\nFoi onde aprendi a falar de cliente, proposta de valor e modelo de receita sem vergonha.\n\nNo mesmo período saíram PROFBIO-GV, um sistema de gestão e diretório de produção docente; SmartFII, para análise de dados de fundos imobiliários; dataRefineR e GeoPCATool, ferramentas em R com DOI no Zenodo; e o ChatBot do PROFBIO.\n\nRepare no padrão: nenhum desses projetos nasceu de edital. Todos nasceram de alguém reclamando de um processo.\n\nA universidade me deu método. O ecossistema de inovação me deu urgência.\n\nFalta um ao outro. E sobra desprezo de parte a parte.\n\nVocê já tentou traduzir seu trabalho para a linguagem de quem paga por ele?",
+      "hashtags": "#Inovacao #Empreendedorismo #IEBT #Sebrae #Zenodo",
+      "fonte_lattes": "linhas 116-135, 1334-1390",
+      "imagem": "23-da-sala-de-aula-para-o-produto.jpg"
+    },
+    {
+      "n": 24,
+      "periodo": "2024 — 2025",
+      "titulo": "817 mil registros e a pergunta que ninguém faz",
+      "instituicao": "SESAI · Auditoria de dados em saúde indígena",
+      "local": "Brasília · DF",
+      "sinopse": "Saneamento de base em R, quatro relatórios técnicos e ciência aberta.",
+      "chips": [
+        "Governança de Dados",
+        "R",
+        "Zenodo"
+      ],
+      "motivo": "rede",
+      "legenda": "Em 2024 fiz a auditoria de uma base de dados de saúde indígena. 817 mil registros.\n\nO trabalho era para a Secretaria Especial de Saúde Indígena, a SESAI: elaboração da metodologia e execução da auditoria em Big Data, com saneamento em linguagem R — tidyverse, stringdist e janitor — para detectar inconsistências e duplicatas. Rendeu quatro relatórios técnicos publicados com DOI no Zenodo, seguindo princípios de ciência aberta.\n\nO que encontrei não foi “erro de digitação”. Foi o que eu chamo de dívida de governança: o dado existe, o campo existe, mas ninguém definiu quem pode alterar, quando e com qual registro de auditoria.\n\nGoverno não tem problema de dado. Tem problema de processo que produz dado.\n\nA frase que mais repito desde então: dashboard não conserta base. Consertar base conserta dashboard.\n\nNa sua organização, quem é o dono do dado que você usa?",
+      "hashtags": "#GovernancaDeDados #SaudeIndigena #RStats #BigData #CienciaAberta",
+      "fonte_lattes": "linhas 1385-1445",
+      "imagem": "24-817-mil-registros-e-a-pergunta-que-ninguem-faz.jpg"
+    },
+    {
+      "n": 25,
+      "periodo": "2024",
+      "titulo": "Voltar para casa por outra porta",
+      "instituicao": "UNIVALE · Universidade Vale do Rio Doce",
+      "local": "Governador Valadares · MG",
+      "sinopse": "Novo vínculo acadêmico e o primeiro sistema full-stack levado a mercado.",
+      "chips": [
+        "UNIVALE",
+        "Full-Stack",
+        "Território"
+      ],
+      "motivo": "curvas",
+      "legenda": "Em 2024 comecei a atuar na Universidade Vale do Rio Doce, a UNIVALE, em Governador Valadares. No mesmo ano lancei o iSell, uma plataforma full-stack para comercialização e gestão de ativos veiculares.\n\nParece desconexo. Não é.\n\nA UNIVALE me colocou em outro território institucional e num projeto de ciência cidadã com o laboratório LEAS. O iSell me colocou do lado de quem empreende — e de quem precisa que o software funcione no celular do vendedor, com 3G e sem treinamento.\n\nFoi o ano em que parei de chamar meu lado desenvolvedor de “hobby”. Ele é parte do método: eu testo hipótese construindo sistema.\n\nA academia tem um preconceito silencioso contra quem constrói. Como se implementar fosse menor que propor.\n\nDiscordo. A implementação é onde a teoria encontra o atrito.\n\nVocê já construiu algo que usou o próprio método de pesquisa como matéria-prima?",
+      "hashtags": "#UNIVALE #DesenvolvimentoFullStack #Territorio #Empreendedorismo #CienciaCidada",
+      "fonte_lattes": "linhas 136-140, 665-675, 1372-1373",
+      "imagem": "25-voltar-para-casa-por-outra-porta.jpg"
+    },
+    {
+      "n": 26,
+      "periodo": "2024 — atual",
+      "titulo": "O mosquito, o rejeito e o celular do vizinho",
+      "instituicao": "LEAS · UNIVALE · Ciência Cidadã",
+      "local": "Governador Valadares · MG",
+      "sinopse": "Vetores, saneamento e rejeito de mineração medidos pela própria comunidade.",
+      "chips": [
+        "Ciência Cidadã",
+        "Vetores",
+        "Rio Doce"
+      ],
+      "motivo": "onda",
+      "legenda": "Desde 2024 integro um projeto de ciência cidadã sobre vetores de doenças no território urbano, no LEAS/UNIVALE, coordenado por Renata Bernardes Faria Campos.\n\nA hipótese: as condições de saneamento e o acúmulo de rejeito de mineração impactam a transmissão de doenças por vetores nas áreas próximas à calha do rio Doce. Aedes aegypti para arboviroses, flebotomíneos para leishmaniose.\n\nO método é o que me interessa. A comunidade registra, por aplicativo, locais de risco para proliferação de vetores, num banco de imagens. Estudantes de Engenharia Civil e Ambiental fazem as coletas. Os resultados são comparados com dados da prefeitura, do DATASUS e dos boletins epidemiológicos.\n\nCiência cidadã não é ciência de segunda linha. É a única forma de cobrir um território inteiro com orçamento de universidade pequena.\n\nE cria um efeito colateral que nenhum artigo mede: o morador que fotografa o quintal do vizinho nunca mais vê aquele quintal do mesmo jeito.\n\nQual problema do seu bairro você conseguiria medir com o celular?",
+      "hashtags": "#CienciaCidada #Vetores #RioDoce #SaudePublica #UNIVALE",
+      "fonte_lattes": "linhas 664-690",
+      "imagem": "26-o-mosquito-o-rejeito-e-o-celular-do-vizinho.jpg"
+    },
+    {
+      "n": 27,
+      "periodo": "2025",
+      "titulo": "Do ESP32 ao sinal da escola",
+      "instituicao": "Kora · MãoNaRoda",
+      "local": "Governador Valadares · MG",
+      "sinopse": "IoT na automação escolar e um marketplace mobile-first para serviços autônomos.",
+      "chips": [
+        "IoT",
+        "ESP32",
+        "Mobile-First"
+      ],
+      "motivo": "rede",
+      "legenda": "Em 2025 lancei o Kora e o MãoNaRoda. Dois sistemas, dois públicos, a mesma teimosia.\n\nO Kora é um sistema de gestão de ambientação musical e automação de sinais escolares via IoT — ESP32, firmware próprio, o sinal de aula da escola automatizado. Parece pequeno. Uma escola que toca o sinal na hora certa, sem interromper aula para alguém apertar botão, ganha minutos por dia. Multiplique por 200 dias letivos.\n\nO MãoNaRoda é uma plataforma mobile-first de intermediação de serviços autônomos, pensada para a economia gig e para geolocalização.\n\nNenhum dos dois é paper. Os dois são pesquisa aplicada no sentido literal: alguém tinha um problema, eu construí a solução e ela está em uso.\n\nSou professor com dedicação exclusiva e faço isso no intervalo. Não é sacrifício — é o que mantém minha aula honesta.\n\nQual foi a última vez que você resolveu um problema real com o que ensina?",
+      "hashtags": "#IoT #ESP32 #CulturaMaker #AutomacaoEscolar #Inovacao",
+      "fonte_lattes": "linhas 1344-1346, 1351-1354",
+      "imagem": "27-do-esp32-ao-sinal-da-escola.jpg"
+    },
+    {
+      "n": 28,
+      "periodo": "2025 — 2026",
+      "titulo": "Tecnologia e inovação em saúde",
+      "instituicao": "Pós-doutorado · UNIVALE",
+      "local": "Governador Valadares · MG",
+      "sinopse": "Tempo protegido para entender por que a IA avança em artigo e trava na prática.",
+      "chips": [
+        "CAPES/PRAPG",
+        "Pós-doutorado",
+        "Inovação em Saúde"
+      ],
+      "motivo": "trelica",
+      "legenda": "Entre 2025 e 2026 fiz pós-doutorado na UNIVALE, no PPG em Gestão Integrada do Território, com bolsa CAPES/PRAPG.\n\nO tema: tecnologia e inovação em saúde, com foco em ciência de dados e inteligência artificial. O relatório final foi entregue em novembro de 2026.\n\nO pós-doutorado tem uma função estranha na carreira brasileira: ele não é exigência, não é promoção e não paga melhor. É tempo protegido para pensar.\n\nUsei o tempo para uma pergunta que me incomodava desde a tese: por que a IA em saúde no Brasil avança em artigo e trava em implantação?\n\nA resposta que construí tem três palavras e nenhuma delas é “IA”: dado, processo e gente. Nessa ordem.\n\nSe você tivesse seis meses protegidos para pensar num problema só, qual seria?",
+      "hashtags": "#PosDoutorado #CAPES #InovacaoEmSaude #InteligenciaArtificial #UNIVALE",
+      "fonte_lattes": "linhas 98-104 (PPG e PRAPG conforme perfil profissional, ausentes do Lattes)",
+      "imagem": "28-tecnologia-e-inovacao-em-saude.jpg"
+    },
+    {
+      "n": 29,
+      "periodo": "2026",
+      "titulo": "O próximo capítulo",
+      "instituicao": "UFJF · Comitê de Governança Digital",
+      "local": "Governador Valadares · MG",
+      "sinopse": "Vinte e seis anos medindo, modelando e ensinando — e o que vem depois.",
+      "chips": [
+        "Governança Digital",
+        "PROFBIO",
+        "Balanço"
+      ],
+      "motivo": "curvas",
+      "legenda": "Chegamos ao capítulo de hoje.\n\nEm 2026 assumi como membro do Comitê de Governança Digital da UFJF, campus Governador Valadares. Dei entrevistas sobre como as IAs modificam os territórios humanos e sobre o que a universidade ensina quando a IA já responde.\n\nVinte e seis anos depois de entrar na graduação, continuo fazendo a mesma coisa: medir, modelar e ensinar. Mudou o instrumento — do paquímetro ao modelo de linguagem.\n\nSe eu tivesse que resumir essa trajetória em uma frase, seria: nunca escolhi entre ser cientista e ser construtor. Escolhi ser as duas coisas num lugar onde quase ninguém estava fazendo isso.\n\nEsta série foi um exercício de memória e de honestidade. Se ela serviu para alguma coisa, espero que seja para mostrar que carreira científica no interior do Brasil não é plano B.\n\nÉ plano A, com mais atrito e mais sentido.\n\nO que você gostaria de ter lido no seu próprio currículo Lattes?",
+      "hashtags": "#CarreiraCientifica #UFJF #GovernadorValadares #CienciaBrasileira #LinkedIn",
+      "fonte_lattes": "linhas 435-438, 1456-1458, 1471-1474",
+      "imagem": "29-o-proximo-capitulo.jpg"
+    }
+  ]
+}
